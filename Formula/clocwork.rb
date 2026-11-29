@@ -3,8 +3,8 @@ class Clocwork < Formula
 
   desc "Chart lines of code, AI-assisted commits and token cost over Git history"
   homepage "https://github.com/nicktoumpelis/clocwork"
-  url "https://files.pythonhosted.org/packages/89/c7/7e5c0e63fc372a37a26543a16da6b35955b1524b171da17342ec49d1083c/clocwork-0.4.0.tar.gz"
-  sha256 "223c72033846633974adbb5bd954db3318a9f6b8758c453ad1560a62b3b04b79"
+  url "https://files.pythonhosted.org/packages/31/b3/aaa1d83c1112be6fa8e8cb2018e079e4d40a59209e700a9ba9e6fabdea1f/clocwork-0.5.0.tar.gz"
+  sha256 "524eac91fc6d896d555e29778e078b13ce589b71a6107812aa4ef1a9567a3217"
   license "MIT"
 
   bottle do
