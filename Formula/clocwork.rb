@@ -8,9 +8,9 @@ class Clocwork < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/nicktoumpelis/homebrew-tap/releases/download/clocwork-0.5.1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "86589810a36bc9960fa9c5d5c3e172497629d473add2de73afdb2fe6517fd092"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "0953f80227f299b8f5d4ad5251ca73c373d066960c64455c052e1a982fdff8b5"
+    root_url "https://github.com/nicktoumpelis/homebrew-tap/releases/download/clocwork-0.6.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "1b6982bcc82447bdfa47596db7e654e874ada8431038011628d15baa159eb7da"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "748f8089fc5cde669288ce17bc1374a18f7a29e01f6c69a9816f5b33dcd01503"
   end
 
   depends_on "cloc"
